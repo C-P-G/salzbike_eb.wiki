@@ -11,6 +11,7 @@
    - Create EB instance, creates the ./elasticbeanstalk folder that configures the instance
     - eb init -p docker -r eu-central-1 salzbikeshiny
     - eb create salzbikeshiny-env
+- encoding needs to be corrected for aws, works fine with docker but problems when pushing to eb with Umlaute 
 
    - 
 4. Set up Github Actions 
