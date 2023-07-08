@@ -6,6 +6,7 @@
    - build docker image (docker build -t salzbike .
    - run the docker container (docker run -p 3838:80 salzbike)
    - check on [http://localhost:3838:80](http://localhost:3838:80)
+- the built docker image needs to have the same name as in the Dockerfile.aws.json file 
   
 2. Test if docker image runs on Elastic Beanstalk
    [Tutorial](https://kirtfieldk.medium.com/guid-deploying-container-on-aws-elastic-beanstalk-f586f02c5de5)
